@@ -2,6 +2,10 @@
 
 # Laravel Go Umami
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-umami?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-umami/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-umami/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-umami/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-umami?style=flat-square)](LICENSE.md)
+
 [Umami Analytics script](https://umami.is) for [Laravel for Go](https://go.laravel.com), with its settings stored in the database: change them without a deploy.
 
 Go port of [jeffersongoncalves/laravel-umami](https://github.com/jeffersongoncalves/laravel-umami). The settings live in the same `settings` rows (group `umami`), through [laravel-go-settings](https://github.com/jeffersongoncalves/laravel-go-settings), so a PHP app and a Go app can share them.
